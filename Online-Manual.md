@@ -100,6 +100,6 @@ You can use txt file only like destination. And in this case you needs to mark f
 ```
 
 ## Examples command line
-```
+```javascript
 joiner -c="..\config\config_xlsx2dbf.xml" -l="..\log\%%d_%%t_joiner_xlsx2dbf.log" -lr -a
 ```
