@@ -5,12 +5,32 @@ Also you can create bat file for start execute. Execute trought bat file provide
 * Automatically close the program after the task is completed
 * and more...
 
-## Examples
+```javascript
+  -h | -help - Show help
+  -i | -info - Show info about author
+  -c | -config = <path_to_file> - Specify path to the xml config file
 
-### Xml config file
+  -su | -srcuser - Source Database Username in open text
+  -sp | -srcpassword - Source Database Password in open text
+  -du | -dstuser - Destination Database Username in open text
+  -dp | -dstpassword - Destination Database Password in open text
+  -gp | -getpassword - Show encoded value of password
+   
+  -ac | -accesscode - Show encoded value of username and password
+  -acp | -accesscodepersonal - Show encoded value of username and password linked to OS user  (not realised)
+  -acw | -accesscodeworkstation - Show encoded value of username and password linked to personal workstation (not realised)
+   
+  -s | -silent - Silent mode
+  -a | -auto - Auto start execute (not needs with -s/-silent option)
+  -ae | -autoexit - Auto exit after execute (not needs with -s/-silent option)
+  -l | -log = <path_to_file> - Specify path to the log file
+  -lr | -logrewrite - Rewrite log file
+```
+
+## Examples Xml config file
 
 #### Excel to Dbf
-```
+```xml
 <?xml version="1.0" encoding="windows-1251"?>
 <config>
   <import>
@@ -26,7 +46,7 @@ Also you can create bat file for start execute. Execute trought bat file provide
 
 #### Excel to Excel (Multiple files to one file)
 
-```
+```xml
 <?xml version="1.0" encoding="windows-1251"?>
 <config>
   <import>
@@ -41,7 +61,7 @@ Also you can create bat file for start execute. Execute trought bat file provide
 ```
 
 #### Dbf to Oracle throuth Pl/Sql-procedure (Multiple files to one file)
-```
+```xml
 <?xml version="1.0" encoding="windows-1251"?>
 <config>
   <import>
@@ -59,7 +79,7 @@ Also you can create bat file for start execute. Execute trought bat file provide
 </config>
 ```
 
-## Example command line
+## Examples command line
 ```
 joiner -c="..\config\config_xlsx2dbf.xml" -l="..\log\%%d_%%t_joiner_xlsx2dbf.log" -lr -a
 ```
