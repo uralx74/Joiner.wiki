@@ -5,6 +5,14 @@ Also you can create bat file for start execute. Execute trought bat file provide
 * Automatically close the program after the task is completed
 * and more...
 
+## Command-line using
+
+In general, the format of the command line looks like this:  
+```javascript
+Joiner [-c=путь_к_файлу] [-du=my_user1 -dp=my_password1] [-su=my_user2 -sp=my_password2] [-h] [...]
+```
+### Command-line arguments
+
 ```javascript
   -h | -help - Show help
   -i | -info - Show info about author
@@ -26,6 +34,18 @@ Also you can create bat file for start execute. Execute trought bat file provide
   -l | -log = <path_to_file> - Specify path to the log file
   -lr | -logrewrite - Rewrite log file
 ```
+
+---
+
+## Features of use
+### Excel files
+You can use .xls/.xlsx file like sorce and like destination. 
+First (title) row - of xls or xlsx file must be row with names of fields. First blank value in this row will be sign that table is end.
+
+### Text files
+You can use txt file only like destination. And in this case you needs to mark fields in text like ":field_name".
+
+---
 
 ## Examples Xml config file
 
