@@ -50,7 +50,7 @@ Also you can create bat file for start execute. Execute trought bat file provide
       <dbase4 file="s:\CMI\Joiner\input_mailbank\bd*.dbf"/>
   </import>
   <export>
-    <oraproc server="10.7.0.10:1521:esale" procedure="PK_ADMIN_EDIT.P_MAILBANK_ADD_ED_new" table="nasel_mailbank" truncate="true" code="йrOЫ.%ebяB#&quot;fЧД5">
+    <oraproc server="10.7.0.10:1521:esale" procedure="PK_ADMIN_EDIT.P_MAILBANK_ADD_ED_new" table="nasel_mailbank" truncate="true" code="йr.%eфquot;fЧД5">
       <field name="p_nsezon" name_src="nsezon"/>
       <field name="p_summa_e" name_src="summa_e"/>
       <field name="p_p_nd" name_src="p_nd"/>
