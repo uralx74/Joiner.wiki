@@ -1,5 +1,3 @@
-# Joiner manual
-
 To configure task need to create xml configure file. 
 Also you can create bat file for start execute. Execute trought bat file provides more features like:
 * Silence mode
