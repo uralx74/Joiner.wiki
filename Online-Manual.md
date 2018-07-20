@@ -1,4 +1,4 @@
-To configure task need to create xml configure file. 
+To configure the Joiner need to create xml configure file. 
 Also you can create bat file for start execute. Execute trought bat file provides more features like:
 * Silence mode
 * Logging to .log file
