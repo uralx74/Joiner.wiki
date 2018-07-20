@@ -45,7 +45,7 @@ Joiner [-c=путь_к_файлу] [-du=my_user1 -dp=my_password1] [-su=my_user2
 
 ### Конфигурационный файл Xml
 
-#### Из Excel в .Dbf
+#### Из Excel в Dbf
 ```xml
 <?xml version="1.0" encoding="windows-1251"?>
 <config>
@@ -76,7 +76,7 @@ Joiner [-c=путь_к_файлу] [-du=my_user1 -dp=my_password1] [-su=my_user2
 </config>
 ```
 
-#### Их Dbf в Oracle через процедуру в пакете Pl/Sql (Объединение нескольких файлов в одну или несколько таблиц)
+#### Из Dbf в Oracle через процедуру в пакете Pl/Sql (Объединение нескольких файлов в одну или несколько таблиц)
 ```xml
 <?xml version="1.0" encoding="windows-1251"?>
 <config>
