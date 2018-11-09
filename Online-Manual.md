@@ -160,18 +160,17 @@ name_src
 The name of field at Source.
 If name_src not specified then this parameter equals name.
 
-code
+**code**
 This is an encrypted username and password value. To get this value you need to run a program with special keys.
 
-truncate
+**truncate**
 If truncate is true then Destination before loading data table would be truncated.
 
-Retry_interval
+**Retry_interval**
 Interval in seconds between attempts to open a dataset.
 
-Active
+**Active**
 If Active is true (default: true), then the application will use this field during data copying. Otherwise, the field will simply be created in the Destination (if it did not exist before).
-
 
 ---
 
