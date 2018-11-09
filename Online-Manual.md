@@ -76,7 +76,7 @@ You can use txt file only like destination. And in this case you needs to mark f
 <excel file="..\data\*_import.xlsx" />
 ```
 ```xml
-<orasql sql="c:\path\import.sql" server="10.7.0.10:1521:esale" code="йbяrOЫ.B#&quot;fЧД%e5" retry_count="1" retry_interval="10"/>
+<orasql sql="c:\path\import.sql" server="10.7.0.10:1521:esale" code="adfadfgreqb34fhgjhds1435" retry_count="1" retry_interval="10"/>
 ```
 ```xml
 <orasql sql="c:\path\import.sql" server="10.7.0.10:1521:esale" username="myusername" password="mypwd" />
@@ -157,6 +157,9 @@ Then fields like /**:test_field**/ and /**:dt**/ will be replaced to values in f
 name_src
 The name of field at Source.
 If name_src not specified then this parameter equals name.
+
+code
+This is an encrypted username and password value. To get this value you need to run a program with special keys.
 
 truncate
 If truncate is true then Destination before loading data table would be truncated.
