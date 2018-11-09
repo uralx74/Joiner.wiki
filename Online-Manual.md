@@ -97,8 +97,7 @@ You can use txt file only like destination. And in this case you needs to mark f
 </dbase4>
 ```
 
-Type
-Must be one of the following values: C, D, F, L, M, N
+**Type** must be one of the following values: C, D, F, L, M, N
 
 
 
