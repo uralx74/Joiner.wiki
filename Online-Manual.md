@@ -51,16 +51,16 @@ You can use txt file only like destination. And in this case you needs to mark f
 ```xml
 <?xml version="1.0" encoding="windows-1251"?>
 <config>
-  <import>
+    <import>
 
-       Source settings
+        Source settings
 
-  </import>
-  <export>
+    </import>
+    <export>
     
-	Destination (result) setting
+        Destination (result) setting
 
-  </export>
+    </export>
 </config>
 ```
 
@@ -89,11 +89,11 @@ You can use txt file only like destination. And in this case you needs to mark f
 #### Dbf
 ```xml
 <dbase4 file="..\data\result.dbf" truncate="true" retry_count="3" retry_interval="60">
-<field name="first_name" name_src="field_in_souce01" type="C" length="60"/>
-<field name="second_name" name_src="field_in_souce02" type="C" length="60" active="true"/>
-<field name="cars_pcs" type="N" length="2" decimals="0" enable="false"/>
-<field name="saldo" type="N" length="9" decimals="2"/>
-<field name="pay_dt" type="D"/> 
+    <field name="first_name" name_src="field_in_souce01" type="C" length="60"/>
+    <field name="second_name" name_src="field_in_souce02" type="C" length="60" active="true"/>
+    <field name="cars_pcs" type="N" length="2" decimals="0" enable="false"/>
+    <field name="saldo" type="N" length="9" decimals="2"/>
+    <field name="pay_dt" type="D"/> 
 </dbase4>
 ```
 
@@ -105,51 +105,53 @@ Must be one of the following values: C, D, F, L, M, N
 #### Excel
 ```xml
 <excel file="c:\myfolder\result.xlsx" truncate="true" retry_count="3" retry_interval="60">
-<field name="column_title01" name_src="field_in_souce01" format="@" active="true"/>
-<field name="column_title02" name_src="field_in_souce02" format="0.00"/>
-<field name="column_title03" format="0.00"/>
+    <field name="column_title01" name_src="field_in_souce01" format="@" active="true"/>
+    <field name="column_title02" name_src="field_in_souce02" format="0.00"/>
+    <field name="column_title03" format="0.00"/>
 </excel>
 ```
 
 #### Oracle Procedure
 ```xml
 <oraproc server="10.7.0.10:1521:GREATTUBE" procedure="PIPE_STGUP_PKG.p_stageup_pipe" table="pipe" truncate="true" username="stageup_operator" password="Oasys174">
-<field name="pipe_id" name_src="pipe_no"/>
-<field name="tns" name_src="weight"/>
-<field name="wall" name_src="wall_width"/>
-<field name="diam" name_src="size "/>
-<!-- Disabled -->
-<field name="manufacture" enable="false"/>
+    <field name="pipe_id" name_src="pipe_no"/>
+    <field name="tns" name_src="weight"/>
+    <field name="wall" name_src="wall_width"/>
+    <field name="diam" name_src="size "/>
+        <!-- Disabled -->
+    <field name="manufacture" enable="false"/>
 </oraproc>
 ``` 
 
 #### Oracle Table
 ```xml
 <oratable server="10.7.0.10:1521:esale" table="pipe" truncate="true" username="stageup_operator" password="Oasys174">
-<field name="pipe_id" name_src="pipe_no"/>
-<field name="tns" name_src="weight"/>
-<field name="wall" name_src="wall_width"/>
-<field name="diam" name_src="size"/>
-<!-- Disabled -->
-<field name="manufacture" enable="false"/>
+    <field name="pipe_id" name_src="pipe_no"/>
+    <field name="tns" name_src="weight"/>
+    <field name="wall" name_src="wall_width"/>
+    <field name="diam" name_src="size"/>
+        <!-- Disabled -->
+    <field name="manufacture" enable="false"/>
 </oratable> 
 ```
 
 #### Sql text
 ```xml
 <sqltext template="c:\example\export.sql" file="c:\Output\result.sql">
-<field name="dt" name_src="char_val_dttm"/>
-<field name="test_field" name_src="test_field"/>
+    <field name="dt" name_src="char_val_dttm"/>
+    <field name="test_field" name_src="test_field"/>
 </sqltext> 
 ```
 Template file c:\example\export.sql must be text file like:
 
+```sql
 select 
   ci_acct.acct_id
   , decode (pp.acct_id, null, 0, 1) pp
   , to_date('/**:dt**/','yyyy-mm-dd') dt
   , /**:test_field**/ test_field
 from ci_acct
+```
 
 Then fields like /**:test_field**/ and /**:dt**/ will be replaced to values in fields test_field and char_val_dttm in first row of source.
 
