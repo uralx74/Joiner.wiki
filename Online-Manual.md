@@ -35,6 +35,10 @@ Joiner [-c=путь_к_файлу] [-du=my_user1 -dp=my_password1] [-su=my_user2
   -lr | -logrewrite - Rewrite log file
 ```
 
+## Examples command line
+```javascript
+joiner -c="..\config\config_xlsx2dbf.xml" -l="..\log\%%d_%%t_joiner_xlsx2dbf.log" -lr -a
+```
 ---
 
 ## Features of use
@@ -223,9 +227,4 @@ If Active is true (default: true), then the application will use this field duri
     </oraproc>
   </export>
 </config>
-```
-
-## Examples command line
-```javascript
-joiner -c="..\config\config_xlsx2dbf.xml" -l="..\log\%%d_%%t_joiner_xlsx2dbf.log" -lr -a
 ```
